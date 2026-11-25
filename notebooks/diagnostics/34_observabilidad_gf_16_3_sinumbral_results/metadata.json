@@ -1,0 +1,56 @@
+{
+  "model": "G/F 16_3",
+  "EKF": "sin umbral",
+  "R": 0.00218,
+  "D_theta": [
+    [
+      1.0407625451662318e-05,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.001966253900756081,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.01530969965801183
+    ]
+  ],
+  "state_names": [
+    "X",
+    "N",
+    "G",
+    "F",
+    "E",
+    "Cd"
+  ],
+  "physical_scales": [
+    0.1,
+    0.02,
+    5.0,
+    5.0,
+    2.0,
+    0.1
+  ],
+  "sum_difference_scales": [
+    0.1,
+    0.02,
+    10.0,
+    10.0,
+    2.0,
+    0.1
+  ],
+  "horizons_h": [
+    6,
+    12,
+    24
+  ],
+  "anchor_step_h": 2,
+  "rank_relative_tolerance": 1e-06,
+  "source": "docs/presentaciones/figuras_16_3_model_ekf_sinumbral/results.pkl",
+  "conditional_partition": true,
+  "measurement_only_prior": false
+}

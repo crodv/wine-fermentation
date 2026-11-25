@@ -8,3 +8,6 @@ dist/
 .venv/
 .DS_Store
 Thumbs.db
+/tmp/
+/docs/presentaciones/**/*.png
+/results/cad/

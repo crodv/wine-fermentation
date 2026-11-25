@@ -1,0 +1,13 @@
+caso,variable,mejoran,empeoran,evaluables
+Actual + YXN,CO2,9,0,9
+Actual + YXN,N,6,0,6
+Actual + YXN,X,2,7,9
+Actual + YXN,GF,7,2,9
+Cuatro diagonales,CO2,9,0,9
+Cuatro diagonales,N,2,4,6
+Cuatro diagonales,X,3,6,9
+Cuatro diagonales,GF,8,1,9
+Cuatro correlacionadas,CO2,6,3,9
+Cuatro correlacionadas,N,3,3,6
+Cuatro correlacionadas,X,3,6,9
+Cuatro correlacionadas,GF,8,1,9

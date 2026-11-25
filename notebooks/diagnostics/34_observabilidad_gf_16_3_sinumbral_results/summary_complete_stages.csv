@@ -1,0 +1,541 @@
+LAB,coordenadas,etapa_inicio,estado,n,mediana_exclusivo,fraccion_snr1
+LAB016,G y F,Activación incompleta,Cd,7,0.0066256780065387525,0.0
+LAB016,G y F,Activación incompleta,E,7,0.00047495199621770044,0.0
+LAB016,G y F,Activación incompleta,F,7,0.000609206598578799,0.0
+LAB016,G y F,Activación incompleta,G,7,0.0006100515100918831,0.0
+LAB016,G y F,Activación incompleta,N,7,0.0004092183101885906,0.0
+LAB016,G y F,Activación incompleta,X,7,0.028669738290352884,0.0
+LAB016,G y F,Antes: N disponible,Cd,16,0.007906080664044985,0.0
+LAB016,G y F,Antes: N disponible,E,16,0.0017208538188760352,0.0
+LAB016,G y F,Antes: N disponible,F,16,0.0009195349674456933,0.0
+LAB016,G y F,Antes: N disponible,G,16,0.0021103488052863833,0.0
+LAB016,G y F,Antes: N disponible,N,16,0.03204507915400297,0.0
+LAB016,G y F,Antes: N disponible,X,16,0.047685519378145566,0.0
+LAB016,G y F,Después: N casi agotado,Cd,37,0.0032803507460532544,0.0
+LAB016,G y F,Después: N casi agotado,E,37,0.0005641289717600668,0.0
+LAB016,G y F,Después: N casi agotado,F,37,0.048176803733203294,0.0
+LAB016,G y F,Después: N casi agotado,G,37,0.3797304870355632,0.0
+LAB016,G y F,Después: N casi agotado,N,37,0.024263187574535352,0.0
+LAB016,G y F,Después: N casi agotado,X,37,0.0026552915421962833,0.0
+LAB016,G y F,Después: N disponible,Cd,4,0.029603338731111515,0.0
+LAB016,G y F,Después: N disponible,E,4,0.0014334493634546902,0.0
+LAB016,G y F,Después: N disponible,F,4,0.040751530303760455,0.0
+LAB016,G y F,Después: N disponible,G,4,0.6324443156994248,0.25
+LAB016,G y F,Después: N disponible,N,4,0.03904868121036008,0.0
+LAB016,G y F,Después: N disponible,X,4,0.007973343677741109,0.0
+LAB016,S y D,Activación incompleta,Cd,7,0.006625678006538927,0.0
+LAB016,S y D,Activación incompleta,D,7,0.0006096308062271479,0.0
+LAB016,S y D,Activación incompleta,E,7,0.0004749519962178141,0.0
+LAB016,S y D,Activación incompleta,N,7,0.0004092183101886507,0.0
+LAB016,S y D,Activación incompleta,S,7,0.6896918660937964,0.2857142857142857
+LAB016,S y D,Activación incompleta,X,7,0.028669738290355927,0.0
+LAB016,S y D,Antes: N disponible,Cd,16,0.007906080664044985,0.0
+LAB016,S y D,Antes: N disponible,D,16,0.0016760983045412579,0.0
+LAB016,S y D,Antes: N disponible,E,16,0.0017208538188760376,0.0
+LAB016,S y D,Antes: N disponible,N,16,0.032045079154002884,0.0
+LAB016,S y D,Antes: N disponible,S,16,0.00171939250340432,0.0
+LAB016,S y D,Antes: N disponible,X,16,0.047685519378145955,0.0
+LAB016,S y D,Después: N casi agotado,Cd,37,0.0032803507460532444,0.0
+LAB016,S y D,Después: N casi agotado,D,37,0.10459041977031742,0.0
+LAB016,S y D,Después: N casi agotado,E,37,0.0005641289717600677,0.0
+LAB016,S y D,Después: N casi agotado,N,37,0.02407922352570554,0.0
+LAB016,S y D,Después: N casi agotado,S,37,0.09716119903312892,0.0
+LAB016,S y D,Después: N casi agotado,X,37,0.002655291542196266,0.0
+LAB016,S y D,Después: N disponible,Cd,4,0.029603338731110915,0.0
+LAB016,S y D,Después: N disponible,D,4,0.07479602829894555,0.0
+LAB016,S y D,Después: N disponible,E,4,0.0014334493634546915,0.0
+LAB016,S y D,Después: N disponible,N,4,0.039048681210360474,0.0
+LAB016,S y D,Después: N disponible,S,4,0.08913116573409423,0.0
+LAB016,S y D,Después: N disponible,X,4,0.007973343677741168,0.0
+LAB017,G y F,Activación incompleta,Cd,7,0.004918268978919071,0.0
+LAB017,G y F,Activación incompleta,E,7,0.0005880985540508601,0.0
+LAB017,G y F,Activación incompleta,F,7,0.0008893771012431425,0.0
+LAB017,G y F,Activación incompleta,G,7,0.0007637229115055596,0.0
+LAB017,G y F,Activación incompleta,N,7,0.00021009352700176025,0.0
+LAB017,G y F,Activación incompleta,X,7,0.016063862431929542,0.0
+LAB017,G y F,Antes: N casi agotado,Cd,2,0.014982983771917365,0.0
+LAB017,G y F,Antes: N casi agotado,E,2,0.0012979836085392873,0.0
+LAB017,G y F,Antes: N casi agotado,F,2,0.0018796540535732523,0.0
+LAB017,G y F,Antes: N casi agotado,G,2,0.04350677641295916,0.0
+LAB017,G y F,Antes: N casi agotado,N,2,0.16220325749236647,0.0
+LAB017,G y F,Antes: N casi agotado,X,2,0.0045366673949459955,0.0
+LAB017,G y F,Antes: N disponible,Cd,14,0.014632877802484437,0.0
+LAB017,G y F,Antes: N disponible,E,14,0.0017506143208884755,0.0
+LAB017,G y F,Antes: N disponible,F,14,0.0013490650210760532,0.0
+LAB017,G y F,Antes: N disponible,G,14,0.003511736196713598,0.0
+LAB017,G y F,Antes: N disponible,N,14,0.08893710713919412,0.0
+LAB017,G y F,Antes: N disponible,X,14,0.086379953221257,0.0
+LAB017,G y F,Después: N casi agotado,Cd,29,0.0022405012139288813,0.0
+LAB017,G y F,Después: N casi agotado,E,29,0.00015673901313621638,0.0
+LAB017,G y F,Después: N casi agotado,F,29,0.0744096322918373,0.0
+LAB017,G y F,Después: N casi agotado,G,29,0.700335748356759,0.1724137931034483
+LAB017,G y F,Después: N casi agotado,N,29,0.04174097166617509,0.0
+LAB017,G y F,Después: N casi agotado,X,29,0.0007109506411724992,0.0
+LAB017,G y F,Después: N disponible,Cd,7,0.029433925059436816,0.0
+LAB017,G y F,Después: N disponible,E,7,0.0029767819991987315,0.0
+LAB017,G y F,Después: N disponible,F,7,0.06121445362373373,0.0
+LAB017,G y F,Después: N disponible,G,7,0.15929769287751822,0.0
+LAB017,G y F,Después: N disponible,N,7,0.031540417427400914,0.0
+LAB017,G y F,Después: N disponible,X,7,0.01382035784441937,0.0
+LAB017,S y D,Activación incompleta,Cd,7,0.004918268978919187,0.0
+LAB017,S y D,Activación incompleta,D,7,0.0008232844459407918,0.0
+LAB017,S y D,Activación incompleta,E,7,0.0005880985540508642,0.0
+LAB017,S y D,Activación incompleta,N,7,0.00021009352700173284,0.0
+LAB017,S y D,Activación incompleta,S,7,0.05145701690414852,0.2857142857142857
+LAB017,S y D,Activación incompleta,X,7,0.016063862431927277,0.0
+LAB017,S y D,Antes: N casi agotado,Cd,2,0.014982983771917341,0.0
+LAB017,S y D,Antes: N casi agotado,D,2,0.003626004033864913,0.0
+LAB017,S y D,Antes: N casi agotado,E,2,0.0012979836085392847,0.0
+LAB017,S y D,Antes: N casi agotado,N,2,0.1622032574923664,0.0
+LAB017,S y D,Antes: N casi agotado,S,2,0.0038995171760811283,0.0
+LAB017,S y D,Antes: N casi agotado,X,2,0.004536667394945994,0.0
+LAB017,S y D,Antes: N disponible,Cd,14,0.014632877802484595,0.0
+LAB017,S y D,Antes: N disponible,D,14,0.0021248248055436626,0.0
+LAB017,S y D,Antes: N disponible,E,14,0.001750614320888493,0.0
+LAB017,S y D,Antes: N disponible,N,14,0.08893710713919419,0.0
+LAB017,S y D,Antes: N disponible,S,14,0.003248576961545816,0.0
+LAB017,S y D,Antes: N disponible,X,14,0.08637995322125683,0.0
+LAB017,S y D,Después: N casi agotado,Cd,29,0.0022405012139289377,0.0
+LAB017,S y D,Después: N casi agotado,D,29,0.15132320371730743,0.13793103448275862
+LAB017,S y D,Después: N casi agotado,E,29,0.00015673901313621798,0.0
+LAB017,S y D,Después: N casi agotado,N,29,0.04174097166617568,0.0
+LAB017,S y D,Después: N casi agotado,S,29,0.14573167499227616,0.034482758620689655
+LAB017,S y D,Después: N casi agotado,X,29,0.000710950641172499,0.0
+LAB017,S y D,Después: N disponible,Cd,7,0.029433925059436688,0.0
+LAB017,S y D,Después: N disponible,D,7,0.08613370181830238,0.0
+LAB017,S y D,Después: N disponible,E,7,0.002976781999198736,0.0
+LAB017,S y D,Después: N disponible,N,7,0.03154041742740079,0.0
+LAB017,S y D,Después: N disponible,S,7,0.2067930109902457,0.0
+LAB017,S y D,Después: N disponible,X,7,0.01382035784441936,0.0
+LAB018,G y F,Activación incompleta,Cd,7,0.006097314250920958,0.0
+LAB018,G y F,Activación incompleta,E,7,0.0004281190934182629,0.0
+LAB018,G y F,Activación incompleta,F,7,0.0005099821929133193,0.0
+LAB018,G y F,Activación incompleta,G,7,0.000509657898064041,0.0
+LAB018,G y F,Activación incompleta,N,7,0.0008290504369384895,0.0
+LAB018,G y F,Activación incompleta,X,7,0.051389938319599364,0.0
+LAB018,G y F,Antes: N casi agotado,Cd,2,0.023366746954324332,0.0
+LAB018,G y F,Antes: N casi agotado,E,2,0.004566869782129421,0.0
+LAB018,G y F,Antes: N casi agotado,F,2,0.0028646956092950836,0.0
+LAB018,G y F,Antes: N casi agotado,G,2,0.06403861863181733,0.0
+LAB018,G y F,Antes: N casi agotado,N,2,0.16253741426200136,0.0
+LAB018,G y F,Antes: N casi agotado,X,2,0.011506598282383835,0.0
+LAB018,G y F,Antes: N disponible,Cd,14,0.012916513214201378,0.0
+LAB018,G y F,Antes: N disponible,E,14,0.0018084688153449358,0.0
+LAB018,G y F,Antes: N disponible,F,14,0.0012443539169185794,0.0
+LAB018,G y F,Antes: N disponible,G,14,0.0035272635981062925,0.0
+LAB018,G y F,Antes: N disponible,N,14,0.06367790594485623,0.0
+LAB018,G y F,Antes: N disponible,X,14,0.0665345632443442,0.0
+LAB018,G y F,Después: N casi agotado,Cd,32,0.002665741485838902,0.0
+LAB018,G y F,Después: N casi agotado,E,32,0.00040165602382749165,0.0
+LAB018,G y F,Después: N casi agotado,F,32,0.061499007646259665,0.0
+LAB018,G y F,Después: N casi agotado,G,32,0.46898994702079705,0.0
+LAB018,G y F,Después: N casi agotado,N,32,0.027691438745658013,0.0
+LAB018,G y F,Después: N casi agotado,X,32,0.0020145062707380658,0.0
+LAB018,G y F,Después: N disponible,Cd,4,0.026405597187684517,0.0
+LAB018,G y F,Después: N disponible,E,4,0.002649858552877855,0.0
+LAB018,G y F,Después: N disponible,F,4,0.04688026809690937,0.0
+LAB018,G y F,Después: N disponible,G,4,0.3638152934625477,0.0
+LAB018,G y F,Después: N disponible,N,4,0.05398938142202258,0.0
+LAB018,G y F,Después: N disponible,X,4,0.012787259268648219,0.0
+LAB018,S y D,Activación incompleta,Cd,7,0.006097314250918731,0.0
+LAB018,S y D,Activación incompleta,D,7,0.0005098200103910733,0.0
+LAB018,S y D,Activación incompleta,E,7,0.00042811909341811306,0.0
+LAB018,S y D,Activación incompleta,N,7,0.0008290504369385072,0.0
+LAB018,S y D,Activación incompleta,S,7,1.2521388347869793,0.5714285714285714
+LAB018,S y D,Activación incompleta,X,7,0.051389938319601175,0.0
+LAB018,S y D,Antes: N casi agotado,Cd,2,0.023366746954324003,0.0
+LAB018,S y D,Antes: N casi agotado,D,2,0.005513522035094861,0.0
+LAB018,S y D,Antes: N casi agotado,E,2,0.0045668697821294076,0.0
+LAB018,S y D,Antes: N casi agotado,N,2,0.16253741426199972,0.0
+LAB018,S y D,Antes: N casi agotado,S,2,0.005958213537967472,0.0
+LAB018,S y D,Antes: N casi agotado,X,2,0.011506598282383707,0.0
+LAB018,S y D,Antes: N disponible,Cd,14,0.012916513214201418,0.0
+LAB018,S y D,Antes: N disponible,D,14,0.002340207252514965,0.0
+LAB018,S y D,Antes: N disponible,E,14,0.0018084688153449393,0.0
+LAB018,S y D,Antes: N disponible,N,14,0.06367790594485664,0.0
+LAB018,S y D,Antes: N disponible,S,14,0.0028946351306041486,0.0
+LAB018,S y D,Antes: N disponible,X,14,0.06653456324434437,0.0
+LAB018,S y D,Después: N casi agotado,Cd,32,0.0026657414858389256,0.0
+LAB018,S y D,Después: N casi agotado,D,32,0.13186097400767985,0.0
+LAB018,S y D,Después: N casi agotado,E,32,0.00040165602382748867,0.0
+LAB018,S y D,Después: N casi agotado,N,32,0.026977696461452032,0.0
+LAB018,S y D,Después: N casi agotado,S,32,0.11707833598392595,0.0
+LAB018,S y D,Después: N casi agotado,X,32,0.0020145062707380575,0.0
+LAB018,S y D,Después: N disponible,Cd,4,0.02640559718768488,0.0
+LAB018,S y D,Después: N disponible,D,4,0.08994348340074207,0.0
+LAB018,S y D,Después: N disponible,E,4,0.0026498585528778535,0.0
+LAB018,S y D,Después: N disponible,N,4,0.053989381422022295,0.0
+LAB018,S y D,Después: N disponible,S,4,0.10015480530818592,0.0
+LAB018,S y D,Después: N disponible,X,4,0.012787259268648222,0.0
+LAB019,G y F,Activación incompleta,Cd,9,0.0,0.0
+LAB019,G y F,Activación incompleta,E,9,0.0,0.0
+LAB019,G y F,Activación incompleta,F,9,0.0,0.0
+LAB019,G y F,Activación incompleta,G,9,0.0,0.0
+LAB019,G y F,Activación incompleta,N,9,0.0,0.0
+LAB019,G y F,Activación incompleta,X,9,0.0,0.0
+LAB019,G y F,Antes: N disponible,Cd,18,0.005562796977946472,0.0
+LAB019,G y F,Antes: N disponible,E,18,0.0005779083074443966,0.0
+LAB019,G y F,Antes: N disponible,F,18,0.0007039252781385293,0.0
+LAB019,G y F,Antes: N disponible,G,18,0.0005593608688462923,0.0
+LAB019,G y F,Antes: N disponible,N,18,0.002382386121683279,0.0
+LAB019,G y F,Antes: N disponible,X,18,0.03641253617024648,0.0
+LAB019,G y F,Después: N casi agotado,Cd,42,0.002549283012721052,0.0
+LAB019,G y F,Después: N casi agotado,E,42,0.0004681703197020323,0.0
+LAB019,G y F,Después: N casi agotado,F,42,0.02936635284267375,0.0
+LAB019,G y F,Después: N casi agotado,G,42,0.13265489799311492,0.09523809523809523
+LAB019,G y F,Después: N casi agotado,N,42,0.03846439938903523,0.0
+LAB019,G y F,Después: N casi agotado,X,42,0.0022936888990396833,0.0
+LAB019,G y F,Después: N disponible,Cd,3,0.02458699265844248,0.0
+LAB019,G y F,Después: N disponible,E,3,0.001913794568430458,0.0
+LAB019,G y F,Después: N disponible,F,3,0.002236522249801107,0.0
+LAB019,G y F,Después: N disponible,G,3,0.0082716115032424,0.0
+LAB019,G y F,Después: N disponible,N,3,0.04260147435371158,0.0
+LAB019,G y F,Después: N disponible,X,3,0.005792848289677231,0.0
+LAB019,S y D,Activación incompleta,Cd,9,0.0,0.0
+LAB019,S y D,Activación incompleta,D,9,0.0,0.0
+LAB019,S y D,Activación incompleta,E,9,0.0,0.0
+LAB019,S y D,Activación incompleta,N,9,0.0,0.0
+LAB019,S y D,Activación incompleta,S,9,0.0,0.2222222222222222
+LAB019,S y D,Activación incompleta,X,9,0.0,0.0
+LAB019,S y D,Antes: N disponible,Cd,18,0.005562796977946495,0.0
+LAB019,S y D,Antes: N disponible,D,18,0.001250010351070402,0.0
+LAB019,S y D,Antes: N disponible,E,18,0.0005779083074444236,0.0
+LAB019,S y D,Antes: N disponible,N,18,0.0023823861216832947,0.0
+LAB019,S y D,Antes: N disponible,S,18,0.0007038233152927677,0.0
+LAB019,S y D,Antes: N disponible,X,18,0.03641253617024626,0.0
+LAB019,S y D,Después: N casi agotado,Cd,42,0.0025492830127210485,0.0
+LAB019,S y D,Después: N casi agotado,D,42,0.06369632824415661,0.0
+LAB019,S y D,Después: N casi agotado,E,42,0.0004681703197020326,0.0
+LAB019,S y D,Después: N casi agotado,N,42,0.0361551921514719,0.0
+LAB019,S y D,Después: N casi agotado,S,42,0.049222634742053815,0.0
+LAB019,S y D,Después: N casi agotado,X,42,0.0022936888990397015,0.0
+LAB019,S y D,Después: N disponible,Cd,3,0.02458699265844241,0.0
+LAB019,S y D,Después: N disponible,D,3,0.003570147244192116,0.0
+LAB019,S y D,Después: N disponible,E,3,0.0019137945684304617,0.0
+LAB019,S y D,Después: N disponible,N,3,0.042601474353711546,0.0
+LAB019,S y D,Después: N disponible,S,3,0.005981510904089248,0.0
+LAB019,S y D,Después: N disponible,X,3,0.005792848289677246,0.0
+LAB020,G y F,Activación incompleta,Cd,16,0.0,0.0
+LAB020,G y F,Activación incompleta,E,16,0.0,0.0
+LAB020,G y F,Activación incompleta,F,16,0.0,0.0
+LAB020,G y F,Activación incompleta,G,16,0.0,0.0
+LAB020,G y F,Activación incompleta,N,16,0.0,0.0
+LAB020,G y F,Activación incompleta,X,16,0.0,0.0
+LAB020,G y F,Antes: N disponible,Cd,14,0.0023263047601756915,0.0
+LAB020,G y F,Antes: N disponible,E,14,0.00044219530774790696,0.0
+LAB020,G y F,Antes: N disponible,F,14,0.0002841957624050381,0.0
+LAB020,G y F,Antes: N disponible,G,14,0.00036347353483229933,0.0
+LAB020,G y F,Antes: N disponible,N,14,0.0012924623665339437,0.0
+LAB020,G y F,Antes: N disponible,X,14,0.016281467432320312,0.0
+LAB020,G y F,Después: N casi agotado,Cd,40,0.0034388277552450056,0.0
+LAB020,G y F,Después: N casi agotado,E,40,0.000854948049187936,0.0
+LAB020,G y F,Después: N casi agotado,F,40,0.01476884350393766,0.0
+LAB020,G y F,Después: N casi agotado,G,40,0.17886165287213687,0.05
+LAB020,G y F,Después: N casi agotado,N,40,0.021720679762452837,0.0
+LAB020,G y F,Después: N casi agotado,X,40,0.0029463367483186084,0.0
+LAB020,G y F,Después: N disponible,Cd,5,0.028000430782659395,0.0
+LAB020,G y F,Después: N disponible,E,5,0.001987538084634402,0.0
+LAB020,G y F,Después: N disponible,F,5,0.001405213186529742,0.0
+LAB020,G y F,Después: N disponible,G,5,0.0023289053802700186,0.0
+LAB020,G y F,Después: N disponible,N,5,0.039820053805383115,0.0
+LAB020,G y F,Después: N disponible,X,5,0.009116426628086479,0.0
+LAB020,S y D,Activación incompleta,Cd,16,0.0,0.0
+LAB020,S y D,Activación incompleta,D,16,0.0,0.0
+LAB020,S y D,Activación incompleta,E,16,0.0,0.0
+LAB020,S y D,Activación incompleta,N,16,0.0,0.0
+LAB020,S y D,Activación incompleta,S,16,0.0,0.125
+LAB020,S y D,Activación incompleta,X,16,0.0,0.0
+LAB020,S y D,Antes: N disponible,Cd,14,0.0023263047601757006,0.0
+LAB020,S y D,Antes: N disponible,D,14,0.0015842011103542036,0.0
+LAB020,S y D,Antes: N disponible,E,14,0.00044219530774791617,0.0
+LAB020,S y D,Antes: N disponible,N,14,0.001292462366533937,0.0
+LAB020,S y D,Antes: N disponible,S,14,0.00033243301363147006,0.0
+LAB020,S y D,Antes: N disponible,X,14,0.016281467432320312,0.0
+LAB020,S y D,Después: N casi agotado,Cd,40,0.0034388277552450876,0.0
+LAB020,S y D,Después: N casi agotado,D,40,0.027436102075361513,0.0
+LAB020,S y D,Después: N casi agotado,E,40,0.0008549480491879325,0.0
+LAB020,S y D,Después: N casi agotado,N,40,0.01787961692182314,0.0
+LAB020,S y D,Después: N casi agotado,S,40,0.026189256605640115,0.0
+LAB020,S y D,Después: N casi agotado,X,40,0.0029463367483186756,0.0
+LAB020,S y D,Después: N disponible,Cd,5,0.028000430782659565,0.0
+LAB020,S y D,Después: N disponible,D,5,0.0017483980275379003,0.0
+LAB020,S y D,Después: N disponible,E,5,0.0019875380846344094,0.0
+LAB020,S y D,Después: N disponible,N,5,0.03982005380538343,0.0
+LAB020,S y D,Después: N disponible,S,5,0.006687010088527465,0.0
+LAB020,S y D,Después: N disponible,X,5,0.00911642662808613,0.0
+LAB021,G y F,Activación incompleta,Cd,9,0.006009235879989676,0.0
+LAB021,G y F,Activación incompleta,E,9,0.0004528415817019794,0.0
+LAB021,G y F,Activación incompleta,F,9,0.0006397977487324981,0.0
+LAB021,G y F,Activación incompleta,G,9,0.0006392960020025134,0.0
+LAB021,G y F,Activación incompleta,N,9,0.0005862119388888592,0.0
+LAB021,G y F,Activación incompleta,X,9,0.04019437450109534,0.0
+LAB021,G y F,Antes: N disponible,Cd,9,0.01398301316702801,0.0
+LAB021,G y F,Antes: N disponible,E,9,0.0013714373062353401,0.0
+LAB021,G y F,Antes: N disponible,F,9,0.0017119011219291704,0.0
+LAB021,G y F,Antes: N disponible,G,9,0.0021585484935258835,0.0
+LAB021,G y F,Antes: N disponible,N,9,0.0780101736810234,0.0
+LAB021,G y F,Antes: N disponible,X,9,0.061717766165920854,0.0
+LAB021,G y F,Azúcar casi agotado,Cd,22,0.0005821803954132109,0.0
+LAB021,G y F,Azúcar casi agotado,E,22,4.423889760822891e-05,0.0
+LAB021,G y F,Azúcar casi agotado,F,22,0.007822081914555096,0.0
+LAB021,G y F,Azúcar casi agotado,G,22,1.0599647670395322,0.6818181818181818
+LAB021,G y F,Azúcar casi agotado,N,22,0.0476788774114563,0.0
+LAB021,G y F,Azúcar casi agotado,X,22,7.282973420972719e-05,0.0
+LAB021,G y F,Después: N casi agotado,Cd,29,0.004428956731997508,0.0
+LAB021,G y F,Después: N casi agotado,E,29,0.0002851712718975333,0.0
+LAB021,G y F,Después: N casi agotado,F,29,0.1029019390564745,0.0
+LAB021,G y F,Después: N casi agotado,G,29,0.5292413032429425,0.13793103448275862
+LAB021,G y F,Después: N casi agotado,N,29,0.04867393649811027,0.0
+LAB021,G y F,Después: N casi agotado,X,29,0.0014089260219426723,0.0
+LAB021,G y F,Después: N disponible,Cd,3,0.009942553110566946,0.0
+LAB021,G y F,Después: N disponible,E,3,0.0011501777922391478,0.0
+LAB021,G y F,Después: N disponible,F,3,0.0068318096561032875,0.0
+LAB021,G y F,Después: N disponible,G,3,0.02970825078799186,0.0
+LAB021,G y F,Después: N disponible,N,3,0.06884993391346646,0.0
+LAB021,G y F,Después: N disponible,X,3,0.006118390897641404,0.0
+LAB021,S y D,Activación incompleta,Cd,9,0.0060092358799894545,0.0
+LAB021,S y D,Activación incompleta,D,9,0.0006395469212558153,0.0
+LAB021,S y D,Activación incompleta,E,9,0.0004528415817019739,0.0
+LAB021,S y D,Activación incompleta,N,9,0.000586211938888966,0.0
+LAB021,S y D,Activación incompleta,S,9,0.822148527792994,0.4444444444444444
+LAB021,S y D,Activación incompleta,X,9,0.04019437450109826,0.0
+LAB021,S y D,Antes: N disponible,Cd,9,0.013983013167027913,0.0
+LAB021,S y D,Antes: N disponible,D,9,0.0024151623256765467,0.0
+LAB021,S y D,Antes: N disponible,E,9,0.001371437306235349,0.0
+LAB021,S y D,Antes: N disponible,N,9,0.07801017368102652,0.0
+LAB021,S y D,Antes: N disponible,S,9,0.003081123726918433,0.0
+LAB021,S y D,Antes: N disponible,X,9,0.06171776616592076,0.0
+LAB021,S y D,Azúcar casi agotado,Cd,22,0.0005821803954132658,0.0
+LAB021,S y D,Azúcar casi agotado,D,22,0.016033026852255258,0.0
+LAB021,S y D,Azúcar casi agotado,E,22,4.423889760822931e-05,0.0
+LAB021,S y D,Azúcar casi agotado,N,22,0.04767887734983328,0.0
+LAB021,S y D,Azúcar casi agotado,S,22,0.01527369695988075,0.0
+LAB021,S y D,Azúcar casi agotado,X,22,7.28297342097291e-05,0.0
+LAB021,S y D,Después: N casi agotado,Cd,29,0.004428956731997469,0.0
+LAB021,S y D,Después: N casi agotado,D,29,0.25619993010099074,0.06896551724137931
+LAB021,S y D,Después: N casi agotado,E,29,0.0002851712718975342,0.0
+LAB021,S y D,Después: N casi agotado,N,29,0.048673936498110096,0.0
+LAB021,S y D,Después: N casi agotado,S,29,0.22323114287571388,0.0
+LAB021,S y D,Después: N casi agotado,X,29,0.001408926021942671,0.0
+LAB021,S y D,Después: N disponible,Cd,3,0.009942553110566991,0.0
+LAB021,S y D,Después: N disponible,D,3,0.011116907661236318,0.0
+LAB021,S y D,Después: N disponible,E,3,0.001150177792239146,0.0
+LAB021,S y D,Después: N disponible,N,3,0.06884993391346493,0.0
+LAB021,S y D,Después: N disponible,S,3,0.01771186893146843,0.0
+LAB021,S y D,Después: N disponible,X,3,0.006118390897641409,0.0
+LAB022,G y F,Activación incompleta,Cd,15,0.0,0.0
+LAB022,G y F,Activación incompleta,E,15,0.0,0.0
+LAB022,G y F,Activación incompleta,F,15,0.0,0.0
+LAB022,G y F,Activación incompleta,G,15,0.0,0.0
+LAB022,G y F,Activación incompleta,N,15,0.0,0.0
+LAB022,G y F,Activación incompleta,X,15,0.0,0.0
+LAB022,G y F,Antes: N casi agotado,Cd,8,0.017501500152047746,0.0
+LAB022,G y F,Antes: N casi agotado,E,8,0.0007740808324104992,0.0
+LAB022,G y F,Antes: N casi agotado,F,8,0.008848659542044456,0.0
+LAB022,G y F,Antes: N casi agotado,G,8,0.020963649934041893,0.0
+LAB022,G y F,Antes: N casi agotado,N,8,0.09983092503981375,0.0
+LAB022,G y F,Antes: N casi agotado,X,8,0.0041191074365533875,0.0
+LAB022,G y F,Antes: N disponible,Cd,28,0.0020372772885894463,0.0
+LAB022,G y F,Antes: N disponible,E,28,0.00025457761404735514,0.0
+LAB022,G y F,Antes: N disponible,F,28,0.0003515547010388871,0.0
+LAB022,G y F,Antes: N disponible,G,28,0.0005296736145776507,0.0
+LAB022,G y F,Antes: N disponible,N,28,0.00012661656670472063,0.0
+LAB022,G y F,Antes: N disponible,X,28,0.034921863172516616,0.0
+LAB022,G y F,Azúcar casi agotado,Cd,10,0.001209148267395156,0.0
+LAB022,G y F,Azúcar casi agotado,E,10,0.00011098666154446156,0.0
+LAB022,G y F,Azúcar casi agotado,F,10,0.018824727324930932,0.0
+LAB022,G y F,Azúcar casi agotado,G,10,0.520364042936373,0.2
+LAB022,G y F,Azúcar casi agotado,N,10,0.00880816776126479,0.0
+LAB022,G y F,Azúcar casi agotado,X,10,0.00016577966060319374,0.0
+LAB022,G y F,Después: N casi agotado,Cd,19,0.002204009476098639,0.0
+LAB022,G y F,Después: N casi agotado,E,19,0.0002179209939752307,0.0
+LAB022,G y F,Después: N casi agotado,F,19,0.10414188349563855,0.0
+LAB022,G y F,Después: N casi agotado,G,19,0.6035750485596655,0.0
+LAB022,G y F,Después: N casi agotado,N,19,0.010718758184325371,0.0
+LAB022,G y F,Después: N casi agotado,X,19,0.0014154201082092841,0.0
+LAB022,G y F,Después: N disponible,Cd,4,0.0036811555784801255,0.0
+LAB022,G y F,Después: N disponible,E,4,0.001314990867851063,0.0
+LAB022,G y F,Después: N disponible,F,4,0.24843024365995203,0.0
+LAB022,G y F,Después: N disponible,G,4,0.6376910561486575,0.0
+LAB022,G y F,Después: N disponible,N,4,0.0036986362830308235,0.0
+LAB022,G y F,Después: N disponible,X,4,0.004644006841685813,0.0
+LAB022,S y D,Activación incompleta,Cd,15,0.0,0.0
+LAB022,S y D,Activación incompleta,D,15,0.0,0.0
+LAB022,S y D,Activación incompleta,E,15,0.0,0.0
+LAB022,S y D,Activación incompleta,N,15,0.0,0.0
+LAB022,S y D,Activación incompleta,S,15,0.0,0.0
+LAB022,S y D,Activación incompleta,X,15,0.0,0.0
+LAB022,S y D,Antes: N casi agotado,Cd,8,0.01750150015204779,0.0
+LAB022,S y D,Antes: N casi agotado,D,8,0.012449898985087048,0.0
+LAB022,S y D,Antes: N casi agotado,E,8,0.0007740808324104966,0.0
+LAB022,S y D,Antes: N casi agotado,N,8,0.09983092503981292,0.0
+LAB022,S y D,Antes: N casi agotado,S,8,0.02837329512825347,0.0
+LAB022,S y D,Antes: N casi agotado,X,8,0.00411910743655338,0.0
+LAB022,S y D,Antes: N disponible,Cd,28,0.0020372772885894385,0.0
+LAB022,S y D,Antes: N disponible,D,28,0.000575611612407014,0.0
+LAB022,S y D,Antes: N disponible,E,28,0.0002545776140473564,0.0
+LAB022,S y D,Antes: N disponible,N,28,0.00012661656670471627,0.0
+LAB022,S y D,Antes: N disponible,S,28,0.0005477368475086902,0.0
+LAB022,S y D,Antes: N disponible,X,28,0.03492186317251689,0.0
+LAB022,S y D,Azúcar casi agotado,Cd,10,0.0012091482673951457,0.0
+LAB022,S y D,Azúcar casi agotado,D,10,0.037283430078813816,0.0
+LAB022,S y D,Azúcar casi agotado,E,10,0.00011098666154446271,0.0
+LAB022,S y D,Azúcar casi agotado,N,10,0.007350914192865508,0.0
+LAB022,S y D,Azúcar casi agotado,S,10,0.03769704788480089,0.0
+LAB022,S y D,Azúcar casi agotado,X,10,0.00016577966060319293,0.0
+LAB022,S y D,Después: N casi agotado,Cd,19,0.002204009476098641,0.0
+LAB022,S y D,Después: N casi agotado,D,19,0.24902567655741198,0.05263157894736842
+LAB022,S y D,Después: N casi agotado,E,19,0.00021792099397523093,0.0
+LAB022,S y D,Después: N casi agotado,N,19,0.010718758184325243,0.0
+LAB022,S y D,Después: N casi agotado,S,19,0.17826537720207355,0.0
+LAB022,S y D,Después: N casi agotado,X,19,0.0014154201082092852,0.0
+LAB022,S y D,Después: N disponible,Cd,4,0.0036811555784801156,0.0
+LAB022,S y D,Después: N disponible,D,4,0.7687097811124666,0.0
+LAB022,S y D,Después: N disponible,E,4,0.001314990867851063,0.0
+LAB022,S y D,Después: N disponible,N,4,0.0036986362830309064,0.0
+LAB022,S y D,Después: N disponible,S,4,0.3613239279892051,0.0
+LAB022,S y D,Después: N disponible,X,4,0.004644006841685822,0.0
+LAB023,G y F,Activación incompleta,Cd,12,0.0033677009517244037,0.0
+LAB023,G y F,Activación incompleta,E,12,0.0002404208714899226,0.0
+LAB023,G y F,Activación incompleta,F,12,0.00035045120623712015,0.0
+LAB023,G y F,Activación incompleta,G,12,0.00034918359922520855,0.0
+LAB023,G y F,Activación incompleta,N,12,3.3347778083699573e-05,0.0
+LAB023,G y F,Activación incompleta,X,12,0.0030819708027236044,0.0
+LAB023,G y F,Antes: N casi agotado,Cd,25,0.006367703890417135,0.0
+LAB023,G y F,Antes: N casi agotado,E,25,0.0003882837761375715,0.0
+LAB023,G y F,Antes: N casi agotado,F,25,0.014205712574765699,0.0
+LAB023,G y F,Antes: N casi agotado,G,25,0.01821565802638746,0.0
+LAB023,G y F,Antes: N casi agotado,N,25,0.0686531097092569,0.0
+LAB023,G y F,Antes: N casi agotado,X,25,0.0021245448094776836,0.0
+LAB023,G y F,Antes: N disponible,Cd,14,0.015992979613458937,0.0
+LAB023,G y F,Antes: N disponible,E,14,0.0017248929983863398,0.0
+LAB023,G y F,Antes: N disponible,F,14,0.0024609667667681917,0.0
+LAB023,G y F,Antes: N disponible,G,14,0.0022765115250798808,0.0
+LAB023,G y F,Antes: N disponible,N,14,0.06325911240796091,0.0
+LAB023,G y F,Antes: N disponible,X,14,0.03684062899752421,0.0
+LAB023,G y F,Azúcar casi agotado,Cd,9,0.0007348526031484278,0.0
+LAB023,G y F,Azúcar casi agotado,E,9,5.470588500047621e-05,0.0
+LAB023,G y F,Azúcar casi agotado,F,9,0.01294733173102941,0.0
+LAB023,G y F,Azúcar casi agotado,G,9,0.06653529065730981,0.0
+LAB023,G y F,Azúcar casi agotado,N,9,0.0019638550298672233,0.0
+LAB023,G y F,Azúcar casi agotado,X,9,9.187769206069002e-05,0.0
+LAB023,G y F,Después: N casi agotado,Cd,19,0.001514704891343065,0.0
+LAB023,G y F,Después: N casi agotado,E,19,9.959375779214762e-05,0.0
+LAB023,G y F,Después: N casi agotado,F,19,0.07426936076124678,0.0
+LAB023,G y F,Después: N casi agotado,G,19,0.15229778270726993,0.0
+LAB023,G y F,Después: N casi agotado,N,19,0.0024098526987471115,0.0
+LAB023,G y F,Después: N casi agotado,X,19,0.0007235649463643722,0.0
+LAB023,G y F,Después: N disponible,Cd,5,0.0036790188668281688,0.0
+LAB023,G y F,Después: N disponible,E,5,0.00024906431919339737,0.0
+LAB023,G y F,Después: N disponible,F,5,0.31177985226187277,0.0
+LAB023,G y F,Después: N disponible,G,5,1.820132621967709,1.0
+LAB023,G y F,Después: N disponible,N,5,0.0025203525992575078,0.0
+LAB023,G y F,Después: N disponible,X,5,0.001612568395978657,0.0
+LAB023,S y D,Activación incompleta,Cd,12,0.0033677009517246825,0.0
+LAB023,S y D,Activación incompleta,D,12,0.0003498196201445153,0.0
+LAB023,S y D,Activación incompleta,E,12,0.00024042087148992586,0.0
+LAB023,S y D,Activación incompleta,N,12,3.334777808369103e-05,0.0
+LAB023,S y D,Activación incompleta,S,12,0.04657955412895899,0.25
+LAB023,S y D,Activación incompleta,X,12,0.003081970802723227,0.0
+LAB023,S y D,Antes: N casi agotado,Cd,25,0.0063677038904172934,0.0
+LAB023,S y D,Antes: N casi agotado,D,25,0.016413445357909503,0.0
+LAB023,S y D,Antes: N casi agotado,E,25,0.00038828377613757045,0.0
+LAB023,S y D,Antes: N casi agotado,N,25,0.06865310970925867,0.0
+LAB023,S y D,Antes: N casi agotado,S,25,0.11502264706517433,0.0
+LAB023,S y D,Antes: N casi agotado,X,25,0.002124544809477685,0.0
+LAB023,S y D,Antes: N disponible,Cd,14,0.015992979613458923,0.0
+LAB023,S y D,Antes: N disponible,D,14,0.0024544461736386476,0.0
+LAB023,S y D,Antes: N disponible,E,14,0.0017248929983863302,0.0
+LAB023,S y D,Antes: N disponible,N,14,0.0632591124079609,0.0
+LAB023,S y D,Antes: N disponible,S,14,0.0034318599277958165,0.0
+LAB023,S y D,Antes: N disponible,X,14,0.03684062899752412,0.0
+LAB023,S y D,Azúcar casi agotado,Cd,9,0.0007348526031484203,0.0
+LAB023,S y D,Azúcar casi agotado,D,9,0.031663658816953974,0.0
+LAB023,S y D,Azúcar casi agotado,E,9,5.361037967506057e-05,0.0
+LAB023,S y D,Azúcar casi agotado,N,9,0.0019638550298672758,0.0
+LAB023,S y D,Azúcar casi agotado,S,9,0.021900152989572576,0.0
+LAB023,S y D,Azúcar casi agotado,X,9,9.187769206069128e-05,0.0
+LAB023,S y D,Después: N casi agotado,Cd,19,0.001514704891343073,0.0
+LAB023,S y D,Después: N casi agotado,D,19,0.19281246985116823,0.0
+LAB023,S y D,Después: N casi agotado,E,19,9.95937577921473e-05,0.0
+LAB023,S y D,Después: N casi agotado,N,19,0.0024098526987470364,0.0
+LAB023,S y D,Después: N casi agotado,S,19,0.10251047371781137,0.0
+LAB023,S y D,Después: N casi agotado,X,19,0.0007235649463643788,0.0
+LAB023,S y D,Después: N disponible,Cd,5,0.003679018866828161,0.0
+LAB023,S y D,Después: N disponible,D,5,0.6044815731691263,0.0
+LAB023,S y D,Después: N disponible,E,5,0.0002490643191933975,0.0
+LAB023,S y D,Después: N disponible,N,5,0.002520352599257314,0.0
+LAB023,S y D,Después: N disponible,S,5,0.596082654163988,0.0
+LAB023,S y D,Después: N disponible,X,5,0.0016125683959786552,0.0
+LAB024,G y F,Activación incompleta,Cd,11,0.0008655248526179311,0.0
+LAB024,G y F,Activación incompleta,E,11,7.333050299207368e-05,0.0
+LAB024,G y F,Activación incompleta,F,11,9.818642833479188e-05,0.0
+LAB024,G y F,Activación incompleta,G,11,9.810092913849786e-05,0.0
+LAB024,G y F,Activación incompleta,N,11,2.9577776661068118e-05,0.0
+LAB024,G y F,Activación incompleta,X,11,0.003990916155737406,0.0
+LAB024,G y F,Antes: N casi agotado,Cd,27,0.0055974612022854425,0.0
+LAB024,G y F,Antes: N casi agotado,E,27,0.00028440800522598473,0.0
+LAB024,G y F,Antes: N casi agotado,F,27,0.031884718654435804,0.0
+LAB024,G y F,Antes: N casi agotado,G,27,0.15755969040045698,0.0
+LAB024,G y F,Antes: N casi agotado,N,27,0.058366810792549705,0.0
+LAB024,G y F,Antes: N casi agotado,X,27,0.002201283550248734,0.0
+LAB024,G y F,Antes: N disponible,Cd,13,0.016019385889858392,0.0
+LAB024,G y F,Antes: N disponible,E,13,0.0018972048706180956,0.0
+LAB024,G y F,Antes: N disponible,F,13,0.002013414551069447,0.0
+LAB024,G y F,Antes: N disponible,G,13,0.0033328430293526647,0.0
+LAB024,G y F,Antes: N disponible,N,13,0.10274039350456356,0.0
+LAB024,G y F,Antes: N disponible,X,13,0.06070435666315792,0.0
+LAB024,G y F,Azúcar casi agotado,Cd,12,0.0008936859146821583,0.0
+LAB024,G y F,Azúcar casi agotado,E,12,9.118303507445633e-05,0.0
+LAB024,G y F,Azúcar casi agotado,F,12,0.011498562118582425,0.0
+LAB024,G y F,Azúcar casi agotado,G,12,0.10885307868803976,0.0
+LAB024,G y F,Azúcar casi agotado,N,12,0.0020922106542860274,0.0
+LAB024,G y F,Azúcar casi agotado,X,12,4.394126101308922e-05,0.0
+LAB024,G y F,Después: N casi agotado,Cd,17,0.0013268220019322123,0.0
+LAB024,G y F,Después: N casi agotado,E,17,0.0001136046759519072,0.0
+LAB024,G y F,Después: N casi agotado,F,17,0.042564918623762826,0.0
+LAB024,G y F,Después: N casi agotado,G,17,0.1526237629996587,0.0
+LAB024,G y F,Después: N casi agotado,N,17,0.002642692384888653,0.0
+LAB024,G y F,Después: N casi agotado,X,17,0.0006560070195510471,0.0
+LAB024,G y F,Después: N disponible,Cd,4,0.0035919780920928256,0.0
+LAB024,G y F,Después: N disponible,E,4,0.00022566164986992962,0.0
+LAB024,G y F,Después: N disponible,F,4,0.3418384468469253,0.0
+LAB024,G y F,Después: N disponible,G,4,1.39679556891744,1.0
+LAB024,G y F,Después: N disponible,N,4,0.0022358349333497906,0.0
+LAB024,G y F,Después: N disponible,X,4,0.0015138148878895098,0.0
+LAB024,S y D,Activación incompleta,Cd,11,0.0,0.0
+LAB024,S y D,Activación incompleta,D,11,0.0,0.0
+LAB024,S y D,Activación incompleta,E,11,0.0,0.0
+LAB024,S y D,Activación incompleta,N,11,0.0,0.0
+LAB024,S y D,Activación incompleta,S,11,0.0,0.45454545454545453
+LAB024,S y D,Activación incompleta,X,11,0.0,0.0
+LAB024,S y D,Antes: N casi agotado,Cd,27,0.005597461202285367,0.0
+LAB024,S y D,Antes: N casi agotado,D,27,0.0706369839207471,0.0
+LAB024,S y D,Antes: N casi agotado,E,27,0.0002844080052259842,0.0
+LAB024,S y D,Antes: N casi agotado,N,27,0.05836681079255498,0.0
+LAB024,S y D,Antes: N casi agotado,S,27,0.09447060560307455,0.0
+LAB024,S y D,Antes: N casi agotado,X,27,0.0022012835502487446,0.0
+LAB024,S y D,Antes: N disponible,Cd,13,0.016019385889858462,0.0
+LAB024,S y D,Antes: N disponible,D,13,0.003245641228950126,0.0
+LAB024,S y D,Antes: N disponible,E,13,0.0018972048706180891,0.0
+LAB024,S y D,Antes: N disponible,N,13,0.10274039350456504,0.0
+LAB024,S y D,Antes: N disponible,S,13,0.00356903998547415,0.0
+LAB024,S y D,Antes: N disponible,X,13,0.060704356663157995,0.0
+LAB024,S y D,Azúcar casi agotado,Cd,12,0.0007913708582594635,0.0
+LAB024,S y D,Azúcar casi agotado,D,12,0.025029762220485023,0.0
+LAB024,S y D,Azúcar casi agotado,E,12,9.118303507445538e-05,0.0
+LAB024,S y D,Azúcar casi agotado,N,12,0.002092210654286107,0.0
+LAB024,S y D,Azúcar casi agotado,S,12,0.02127206759486239,0.0
+LAB024,S y D,Azúcar casi agotado,X,12,4.394126101309039e-05,0.0
+LAB024,S y D,Después: N casi agotado,Cd,17,0.0013268220019322105,0.0
+LAB024,S y D,Después: N casi agotado,D,17,0.10386216338470557,0.0
+LAB024,S y D,Después: N casi agotado,E,17,0.00011360467595190708,0.0
+LAB024,S y D,Después: N casi agotado,N,17,0.0026426923848884955,0.0
+LAB024,S y D,Después: N casi agotado,S,17,0.061340103687466736,0.0
+LAB024,S y D,Después: N casi agotado,X,17,0.0006560070195510431,0.0
+LAB024,S y D,Después: N disponible,Cd,4,0.003591978092092829,0.0
+LAB024,S y D,Después: N disponible,D,4,0.658713019967065,0.0
+LAB024,S y D,Después: N disponible,E,4,0.00022566164986992978,0.0
+LAB024,S y D,Después: N disponible,N,4,0.0022358349333497277,0.0
+LAB024,S y D,Después: N disponible,S,4,0.6661798479753774,0.0
+LAB024,S y D,Después: N disponible,X,4,0.0015138148878895094,0.0

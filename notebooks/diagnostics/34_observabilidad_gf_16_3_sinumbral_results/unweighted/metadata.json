@@ -1,0 +1,31 @@
+{
+  "method": "Matriz de observabilidad local de horizonte finito, sin ponderación por ruido",
+  "states": [
+    "X",
+    "N",
+    "G",
+    "F",
+    "E",
+    "Cd"
+  ],
+  "physical_sizes": [
+    0.1,
+    0.02,
+    5.0,
+    5.0,
+    2.0,
+    0.1
+  ],
+  "relative_tolerances": [
+    0.0001,
+    1e-05,
+    1e-06,
+    1e-07,
+    1e-08,
+    1e-10
+  ],
+  "uses_Q_R_in_unweighted_matrix": false,
+  "trajectory": "EKF G/F 16_3 sin umbral guardado, punto de operación condicionado",
+  "comparison": "mismos horizontes y ventanas que el análisis práctico",
+  "symbolic_rank_proven": false
+}

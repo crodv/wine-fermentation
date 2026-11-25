@@ -1,0 +1,4 @@
+inicio,SSE,segundos,success,status,optimality,nfev,message
+nominal,1334.489201500901,1.2425053119659424,True,3,8.105864932241616,8,`xtol` termination condition is satisfied.
+alternativa_A,1334.7367794744412,1.6647961139678955,True,3,33.225419790452634,10,`xtol` termination condition is satisfied.
+alternativa_B,1334.4959626236157,3.9555001258850098,True,3,19.403176079503577,12,`xtol` termination condition is satisfied.

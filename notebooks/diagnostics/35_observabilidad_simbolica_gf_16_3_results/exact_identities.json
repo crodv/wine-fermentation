@@ -1,0 +1,7 @@
+{
+  "retention_rank": 0,
+  "end_constantT_rank": 1,
+  "end_dimension": 4,
+  "phi_zero_unobservable": "N",
+  "end_variableT_minor": "4613*T_dot*g**2*k**2*(3500*E*T - 895000*E - 11463711*T + 3326054670)*exp(-179*E/78924)*exp(-581*T/20000)*exp(7*E*T/789240)/62289977760000000"
+}

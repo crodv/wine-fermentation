@@ -1,0 +1,13 @@
+caso,variable,mejoran_mas_1pct,empeoran_mas_1pct,evaluables,max_cambio_absoluto_pct
+Actual + YXN,CO2,1,0,9,3.902174335366948
+Actual + YXN,N,0,0,6,0.0053193691639252805
+Actual + YXN,X,0,0,9,0.0146027284265271
+Actual + YXN,GF,0,0,9,0.5199860876601514
+Cuatro diagonales,CO2,6,0,9,2.55099599473374
+Cuatro diagonales,N,0,0,6,0.5190978586706141
+Cuatro diagonales,X,0,2,9,1.4960924633625527
+Cuatro diagonales,GF,2,0,9,5.197985221766266
+Cuatro correlacionadas,CO2,2,0,9,1.328210779548089
+Cuatro correlacionadas,N,0,0,6,0.4925197965623296
+Cuatro correlacionadas,X,0,0,9,0.9989205558890601
+Cuatro correlacionadas,GF,2,1,9,3.2843164904654776
