@@ -1,0 +1,388 @@
+<title>Cableado de la bomba peristáltica</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Hoja de banco: un diagrama grande de potencia y motor arriba, tablas de pines y pasos de prueba debajo. Colores de cable = colores de las redes. */
+:root {
+  --bg: #f5f4f8; --surface: #ffffff; --fg: #1c1a23; --muted: #5d5869; --line: #dcd8e4; --accent: #5e2f94;
+  --v12: #d23f36; --v5: #d27512; --v33: #b8327a; --gnd: #1c1a23;
+  --en: #6d4fc2; --stp: #2563c9; --dir: #0f8a78;
+  --verde: #278a45; --amarillo: #bf9200; --gris: #858c96; --rojo: #d23f36;
+  --drv-bg: #f0e8f9; --drv: #6a3aa2; --lm-bg: #e6eef9; --lm: #2459a6;
+  --esp-bg: #ececef; --esp: #2b2a30; --mot-bg: #eef0f2; --mot: #4a4d55;
+  --adp-bg: #f1f0f4; --adp: #6b6676; --chip: #2b2a30;
+  --display: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15131b; --surface: #1d1a25; --fg: #ebe8f2; --muted: #a49eb2; --line: #34303f; --accent: #b48cf0;
+    --v12: #f0645b; --v5: #f2a044; --v33: #e66aae; --gnd: #ebe8f2;
+    --en: #a68cf5; --stp: #6ea2f7; --dir: #3dc3ab;
+    --verde: #4cc272; --amarillo: #e3c23c; --gris: #a8afb9; --rojo: #f0645b;
+    --drv-bg: #2a1f3a; --drv: #a77fe0; --lm-bg: #1b2738; --lm: #6f9ee6;
+    --esp-bg: #24222b; --esp: #8d8a98; --mot-bg: #22232a; --mot: #8f939c;
+    --adp-bg: #22202a; --adp: #8d8899; --chip: #0d0c11;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15131b; --surface: #1d1a25; --fg: #ebe8f2; --muted: #a49eb2; --line: #34303f; --accent: #b48cf0;
+  --v12: #f0645b; --v5: #f2a044; --v33: #e66aae; --gnd: #ebe8f2;
+  --en: #a68cf5; --stp: #6ea2f7; --dir: #3dc3ab;
+  --verde: #4cc272; --amarillo: #e3c23c; --gris: #a8afb9; --rojo: #f0645b;
+  --drv-bg: #2a1f3a; --drv: #a77fe0; --lm-bg: #1b2738; --lm: #6f9ee6;
+  --esp-bg: #24222b; --esp: #8d8a98; --mot-bg: #22232a; --mot: #8f939c;
+  --adp-bg: #22202a; --adp: #8d8899; --chip: #0d0c11;
+  color-scheme: dark;
+}
+
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.55; }
+.page {
+  max-width: 1180px; margin: 0 auto;
+  padding-block: 32px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 36px;
+}
+h1, h2 { font-family: var(--display); text-wrap: balance; margin: 0; letter-spacing: 0.005em; }
+h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.1; font-weight: 700; }
+h2 { font-size: 1.35rem; font-weight: 600; }
+p { margin: 0; }
+.eyebrow { font-family: var(--mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); }
+header { display: grid; gap: 12px; }
+.lead { color: var(--muted); max-width: 68ch; }
+.specs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 0; padding: 0; list-style: none; }
+.specs li { font-family: var(--mono); font-size: 0.8rem; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+.specs b { font-weight: 600; color: var(--accent); }
+
+figure { margin: 0; display: grid; gap: 12px; }
+.diagram-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.diag { display: block; width: 100%; min-width: 900px; height: auto; }
+figcaption { color: var(--muted); font-size: 0.9rem; max-width: 80ch; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; list-style: none; font-size: 0.85rem; }
+.legend li { display: flex; align-items: center; gap: 8px; }
+.sw { width: 22px; height: 4px; border-radius: 2px; flex: none; }
+.sw-x { font-family: var(--mono); font-weight: 600; color: var(--muted); width: 22px; text-align: center; }
+
+/* SVG */
+.diag text { font-family: var(--mono); font-size: 12px; fill: var(--fg); }
+.diag .t-title { font-family: var(--display); font-size: 16px; font-weight: 700; }
+.diag .t-big { font-family: var(--display); font-size: 15px; font-weight: 700; }
+.diag .t-small { font-size: 10.5px; fill: var(--muted); }
+.diag .t-net { font-size: 12px; font-weight: 600; }
+.diag .t-wire { font-size: 11px; fill: var(--muted); }
+.board { stroke-width: 1.6; }
+.adp { fill: var(--adp-bg); stroke: var(--adp); }
+.lm { fill: var(--lm-bg); stroke: var(--lm); }
+.esp { fill: var(--esp-bg); stroke: var(--esp); }
+.drv { fill: var(--drv-bg); stroke: var(--drv); }
+.mot { fill: var(--mot-bg); stroke: var(--mot); }
+.chip { fill: var(--chip); }
+.pad { fill: var(--surface); stroke: var(--fg); stroke-width: 1.2; }
+.w { fill: none; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.wm { fill: none; stroke-width: 3.2; stroke-linecap: round; }
+.coil { fill: none; stroke: var(--fg); stroke-width: 1.8; }
+.plate { stroke: var(--fg); stroke-width: 2.4; fill: none; }
+.nc { stroke: var(--muted); stroke-width: 1.8; }
+.v12 { stroke: var(--v12); } .v5 { stroke: var(--v5); } .v33 { stroke: var(--v33); } .gnd { stroke: var(--gnd); }
+.en { stroke: var(--en); } .stp { stroke: var(--stp); } .dir { stroke: var(--dir); }
+.verde { stroke: var(--verde); } .amarillo { stroke: var(--amarillo); } .gris { stroke: var(--gris); } .rojo { stroke: var(--rojo); }
+.dot { stroke: none; }
+.dot.v12 { fill: var(--v12); } .dot.v33 { fill: var(--v33); } .dot.gnd { fill: var(--gnd); }
+.f-v12 { fill: var(--v12) !important; } .f-v5 { fill: var(--v5) !important; } .f-v33 { fill: var(--v33) !important; } .f-gnd { fill: var(--gnd) !important; }
+
+/* Secciones inferiores */
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 28px; align-items: start; }
+.cols > section { min-width: 0; display: grid; gap: 12px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+th, td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: none; }
+th { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 600; }
+td.pin, td.gpio { font-family: var(--mono); white-space: nowrap; }
+td.gpio { font-weight: 600; }
+td.note { color: var(--muted); }
+.off { color: var(--muted); font-weight: 400 !important; }
+.hint { color: var(--muted); font-size: 0.88rem; }
+
+ol.steps, ul.care { margin: 0; padding-left: 1.3em; display: grid; gap: 8px; }
+ol.steps li::marker { font-family: var(--mono); font-weight: 600; color: var(--accent); }
+ul.care li::marker { color: var(--v12); }
+pre { margin: 0; overflow-x: auto; padding: 14px 16px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line); font-family: var(--mono); font-size: 0.82rem; line-height: 1.6; }
+code { font-family: var(--mono); font-size: 0.9em; }
+.c { color: var(--muted); }
+</style>
+
+<main class="page">
+  <header>
+    <p class="eyebrow">Caja de la bomba · conexiones</p>
+    <h1>Cableado de la bomba peristáltica</h1>
+    <p class="lead">Cómo conectar el adaptador de 12 V, el LM2596, el ESP32 y el DRV8825 para mover la bomba, más la pantalla y los dos flotadores. Revisa los nombres impresos en cada placa antes de soldar o enchufar.</p>
+    <ul class="specs">
+      <li><b>12 V</b> adaptador</li>
+      <li><b>DRV8825</b> · 1/8 de paso · Vref 0,35 V</li>
+      <li><b>LM2596</b> → 5,0 V</li>
+      <li><b>ESP32</b> DevKit v1</li>
+      <li><b>100 µF</b> ≥ 25 V en VMOT</li>
+    </ul>
+  </header>
+
+  <figure>
+    <div class="diagram-wrap">
+      <svg class="diag" viewBox="0 0 1160 680" role="img" aria-label="Potencia y motor: el adaptador de 12 V alimenta el DRV8825 y el LM2596; el LM2596 entrega 5 V al ESP32; el ESP32 controla el DRV8825 con EN, STEP y DIR y le da 3,3 V a RST, SLP, M0 y M1; el DRV8825 alimenta las dos bobinas del motor; todas las tierras están unidas.">
+        <!-- ===== cables: tierra ===== -->
+        <path class="w gnd" d="M112 76 H850 V230 H740"/>
+        <path class="w gnd" d="M250 76 V125"/>
+        <path class="w gnd" d="M300 215 V280"/>
+        <path class="w gnd" d="M740 530 H770 V650 H260 V620"/>
+        <path class="w gnd" d="M826 130 H850"/>
+        <!-- ===== cables: +12 V (con salto sobre la tierra) ===== -->
+        <path class="w v12" d="M112 46 H790 V70 A6 6 0 0 1 790 82 V180 H740"/>
+        <path class="w v12" d="M200 46 V70 A6 6 0 0 1 200 82 V125"/>
+        <path class="w v12" d="M790 130 H812"/>
+        <!-- ===== cables: 5 V y 3,3 V ===== -->
+        <path class="w v5" d="M200 215 V280"/>
+        <path class="w v33" d="M360 355 H500"/>
+        <path class="w v33" d="M560 230 H500 V430 H560"/>
+        <path class="w v33" d="M500 280 H560"/>
+        <path class="w v33" d="M500 380 H560"/>
+        <!-- ===== cables: señales ===== -->
+        <path class="w en" d="M360 320 H430 V180 H560"/>
+        <path class="w stp" d="M360 480 H560"/>
+        <path class="w dir" d="M360 530 H560"/>
+        <!-- ===== cables del motor ===== -->
+        <path class="wm verde" d="M740 280 H1000"/>
+        <path class="wm amarillo" d="M740 330 H1000"/>
+        <path class="wm gris" d="M740 380 H1000"/>
+        <path class="wm rojo" d="M740 430 H1000"/>
+
+        <!-- uniones -->
+        <circle class="dot v12" cx="200" cy="46" r="4.5"/>
+        <circle class="dot gnd" cx="250" cy="76" r="4.5"/>
+        <circle class="dot v12" cx="790" cy="130" r="4.5"/>
+        <circle class="dot gnd" cx="850" cy="130" r="4.5"/>
+        <circle class="dot v33" cx="500" cy="355" r="4.5"/>
+        <circle class="dot v33" cx="500" cy="280" r="4.5"/>
+        <circle class="dot v33" cx="500" cy="380" r="4.5"/>
+
+        <!-- nombres de las redes -->
+        <text class="t-net f-v12" x="470" y="38" text-anchor="middle">+12 V</text>
+        <text class="t-net f-gnd" x="470" y="95" text-anchor="middle">GND común</text>
+        <text class="t-net f-v5" x="208" y="252">5,0 V</text>
+        <text class="t-net f-v33" x="462" y="347" text-anchor="middle">3,3 V</text>
+
+        <!-- ===== adaptador ===== -->
+        <rect class="board adp" x="10" y="22" width="102" height="78" rx="8"/>
+        <text class="t-net" x="52" y="50" text-anchor="middle">Adaptador</text>
+        <text class="t-big" x="54" y="68" text-anchor="middle">12 V</text>
+        <text class="t-small" x="54" y="88" text-anchor="middle">cable cortado</text>
+        <text class="t-net f-v12" x="105" y="50" text-anchor="end">+</text>
+        <text class="t-net" x="105" y="80" text-anchor="end">−</text>
+
+        <!-- ===== condensador ===== -->
+        <line class="plate" x1="812" y1="116" x2="812" y2="144"/>
+        <path class="plate" d="M827 116 Q819 130 827 144"/>
+        <text class="t-small" x="803" y="113" text-anchor="middle">+</text>
+        <text class="t-net" x="862" y="127">100 µF</text>
+        <text class="t-small" x="862" y="142">≥ 25 V, junto a VMOT</text>
+
+        <!-- ===== LM2596 ===== -->
+        <rect class="board lm" x="160" y="125" width="180" height="90" rx="8"/>
+        <rect class="pad" x="196" y="121" width="8" height="8"/>
+        <rect class="pad" x="246" y="121" width="8" height="8"/>
+        <rect class="pad" x="196" y="211" width="8" height="8"/>
+        <rect class="pad" x="296" y="211" width="8" height="8"/>
+        <text x="200" y="143" text-anchor="middle">IN+</text>
+        <text x="250" y="143" text-anchor="middle">IN−</text>
+        <text x="200" y="206" text-anchor="middle">OUT+</text>
+        <text x="300" y="206" text-anchor="middle">OUT−</text>
+        <text class="t-title" x="250" y="168" text-anchor="middle">LM2596</text>
+        <text class="t-small" x="250" y="184" text-anchor="middle">ajustar a 5,0 V</text>
+
+        <!-- ===== ESP32 ===== -->
+        <rect class="board esp" x="160" y="280" width="200" height="340" rx="10"/>
+        <rect class="pad" x="196" y="276" width="8" height="8"/>
+        <rect class="pad" x="296" y="276" width="8" height="8"/>
+        <rect class="pad" x="356" y="316" width="8" height="8"/>
+        <rect class="pad" x="356" y="351" width="8" height="8"/>
+        <rect class="pad" x="356" y="476" width="8" height="8"/>
+        <rect class="pad" x="356" y="526" width="8" height="8"/>
+        <rect class="pad" x="256" y="616" width="8" height="8"/>
+        <text x="200" y="300" text-anchor="middle">VIN</text>
+        <text x="300" y="300" text-anchor="middle">GND</text>
+        <text x="349" y="324" text-anchor="end">D25</text>
+        <text x="349" y="359" text-anchor="end">3V3</text>
+        <text x="349" y="484" text-anchor="end">D26</text>
+        <text x="349" y="534" text-anchor="end">D27</text>
+        <text x="260" y="608" text-anchor="middle">GND</text>
+        <text class="t-title" x="250" y="415" text-anchor="middle">ESP32</text>
+        <text x="250" y="433" text-anchor="middle">DevKit v1</text>
+        <text class="t-small" x="250" y="458" text-anchor="middle">USB al PC para programar</text>
+        <text class="t-small" x="250" y="508" text-anchor="middle">pantalla y flotadores:</text>
+        <text class="t-small" x="250" y="522" text-anchor="middle">ver tablas</text>
+
+        <!-- ===== DRV8825 ===== -->
+        <rect class="board drv" x="560" y="145" width="180" height="420" rx="10"/>
+        <g>
+          <rect class="pad" x="556" y="176" width="8" height="8"/>
+          <rect class="pad" x="556" y="226" width="8" height="8"/>
+          <rect class="pad" x="556" y="276" width="8" height="8"/>
+          <rect class="pad" x="556" y="326" width="8" height="8"/>
+          <rect class="pad" x="556" y="376" width="8" height="8"/>
+          <rect class="pad" x="556" y="426" width="8" height="8"/>
+          <rect class="pad" x="556" y="476" width="8" height="8"/>
+          <rect class="pad" x="556" y="526" width="8" height="8"/>
+          <rect class="pad" x="736" y="176" width="8" height="8"/>
+          <rect class="pad" x="736" y="226" width="8" height="8"/>
+          <rect class="pad" x="736" y="276" width="8" height="8"/>
+          <rect class="pad" x="736" y="326" width="8" height="8"/>
+          <rect class="pad" x="736" y="376" width="8" height="8"/>
+          <rect class="pad" x="736" y="426" width="8" height="8"/>
+          <rect class="pad" x="736" y="476" width="8" height="8"/>
+          <rect class="pad" x="736" y="526" width="8" height="8"/>
+        </g>
+        <text x="572" y="184">EN</text>
+        <text x="572" y="234">M0</text>
+        <text x="572" y="284">M1</text>
+        <text x="572" y="334">M2</text>
+        <text x="572" y="384">RST</text>
+        <text x="572" y="434">SLP</text>
+        <text x="572" y="484">STP</text>
+        <text x="572" y="534">DIR</text>
+        <text x="728" y="184" text-anchor="end">VMOT</text>
+        <text x="728" y="234" text-anchor="end">GND</text>
+        <text x="728" y="284" text-anchor="end">B2</text>
+        <text x="728" y="334" text-anchor="end">B1</text>
+        <text x="728" y="384" text-anchor="end">A1</text>
+        <text x="728" y="434" text-anchor="end">A2</text>
+        <text x="728" y="484" text-anchor="end">FLT</text>
+        <text x="728" y="534" text-anchor="end">GND</text>
+        <text class="t-title" x="650" y="296" text-anchor="middle">DRV8825</text>
+        <text class="t-small" x="650" y="314" text-anchor="middle">Vref 0,35 V</text>
+        <text class="t-small" x="650" y="328" text-anchor="middle">1/8 de paso</text>
+        <rect class="chip" x="628" y="370" width="44" height="50" rx="3"/>
+        <text class="t-small" x="650" y="440" text-anchor="middle">disipador</text>
+        <text class="t-small" x="650" y="454" text-anchor="middle">sobre el chip</text>
+        <!-- sin conectar -->
+        <line class="nc" x1="542" y1="326" x2="550" y2="334"/><line class="nc" x1="550" y1="326" x2="542" y2="334"/>
+        <line class="nc" x1="750" y1="476" x2="758" y2="484"/><line class="nc" x1="758" y1="476" x2="750" y2="484"/>
+
+        <!-- colores de los cables del motor -->
+        <text class="t-wire" x="880" y="273" text-anchor="middle">verde</text>
+        <text class="t-wire" x="880" y="323" text-anchor="middle">amarillo</text>
+        <text class="t-wire" x="880" y="373" text-anchor="middle">gris</text>
+        <text class="t-wire" x="880" y="423" text-anchor="middle">rojo</text>
+
+        <!-- ===== motor ===== -->
+        <rect class="board mot" x="940" y="240" width="200" height="252" rx="14"/>
+        <path class="coil" d="M1000 280 V285 a4.75 4.75 0 0 1 0 9.5 a4.75 4.75 0 0 1 0 9.5 a4.75 4.75 0 0 1 0 9.5 a4.75 4.75 0 0 1 0 9.5 V330"/>
+        <path class="coil" d="M1000 380 V385 a4.75 4.75 0 0 1 0 9.5 a4.75 4.75 0 0 1 0 9.5 a4.75 4.75 0 0 1 0 9.5 a4.75 4.75 0 0 1 0 9.5 V430"/>
+        <text x="1020" y="309">bobina B</text>
+        <text x="1020" y="409">bobina A</text>
+        <text class="t-title" x="1040" y="466" text-anchor="middle">Motor NEMA 17</text>
+        <text class="t-small" x="1040" y="482" text-anchor="middle">de la bomba</text>
+      </svg>
+    </div>
+    <ul class="legend" aria-label="Leyenda">
+      <li><span class="sw" style="background: var(--v12)"></span>+12 V</li>
+      <li><span class="sw" style="background: var(--v5)"></span>+5,0 V</li>
+      <li><span class="sw" style="background: var(--v33)"></span>3,3 V del ESP32</li>
+      <li><span class="sw" style="background: var(--gnd)"></span>GND</li>
+      <li><span class="sw" style="background: var(--en)"></span>EN</li>
+      <li><span class="sw" style="background: var(--stp)"></span>STEP</li>
+      <li><span class="sw" style="background: var(--dir)"></span>DIR</li>
+      <li><span class="sw-x">×</span>sin conectar</li>
+    </ul>
+    <figcaption>Potencia y motor. Un punto une dos cables; donde un cable salta con un arco sobre otro, no se tocan. Los cables del motor van con su color real: cada par (gris–rojo y amarillo–verde) es una bobina.</figcaption>
+  </figure>
+
+  <div class="cols">
+    <section>
+      <h2>Pantalla TFT 3,5"</h2>
+      <p class="hint">XMRTM35018-SPI. El controlador probable es ILI9488 con táctil XPT2046; pantalla y táctil comparten el bus SPI.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Pin pantalla</th><th>ESP32</th><th>Nota</th></tr></thead>
+          <tbody>
+            <tr><td class="pin">VCC</td><td class="gpio">5,0 V</td><td class="note">salida del LM2596. Si la placa dice solo 3,3 V, usa 3V3</td></tr>
+            <tr><td class="pin">GND</td><td class="gpio">GND</td><td class="note"></td></tr>
+            <tr><td class="pin">CS</td><td class="gpio">D5</td><td class="note"></td></tr>
+            <tr><td class="pin">RESET</td><td class="gpio">D17</td><td class="note">en la placa dice TX2</td></tr>
+            <tr><td class="pin">DC / RS</td><td class="gpio">D16</td><td class="note">en la placa dice RX2</td></tr>
+            <tr><td class="pin">SDI (MOSI)</td><td class="gpio">D23</td><td class="note"></td></tr>
+            <tr><td class="pin">SCK</td><td class="gpio">D18</td><td class="note"></td></tr>
+            <tr><td class="pin">LED</td><td class="gpio">3V3</td><td class="note">luz de fondo siempre encendida</td></tr>
+            <tr><td class="pin">SDO (MISO)</td><td class="gpio off">sin conectar</td><td class="note">el ILI9488 no suelta esta línea y bloquearía al táctil</td></tr>
+            <tr><td class="pin">T_CLK</td><td class="gpio">D18</td><td class="note">mismo pin que SCK</td></tr>
+            <tr><td class="pin">T_CS</td><td class="gpio">D21</td><td class="note"></td></tr>
+            <tr><td class="pin">T_DIN</td><td class="gpio">D23</td><td class="note">mismo pin que SDI</td></tr>
+            <tr><td class="pin">T_DO</td><td class="gpio">D19</td><td class="note"></td></tr>
+            <tr><td class="pin">T_IRQ</td><td class="gpio off">sin conectar</td><td class="note"></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Flotadores</h2>
+      <p class="hint">Contacto seco de lengüeta: dos cables, sin polaridad. El firmware activa el pull-up interno.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Flotador</th><th>Cable 1</th><th>Cable 2</th></tr></thead>
+          <tbody>
+            <tr><td>Baño izquierdo</td><td class="gpio">D32</td><td class="gpio">GND</td></tr>
+            <tr><td>Baño derecho</td><td class="gpio">D33</td><td class="gpio">GND</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Pines en el firmware</h2>
+      <pre><span class="c">// Motor (DRV8825)</span>
+#define PIN_EN        25   <span class="c">// LOW = motor activo</span>
+#define PIN_STEP      26
+#define PIN_DIR       27
+<span class="c">// Flotadores (INPUT_PULLUP)</span>
+#define PIN_FLOT_IZQ  32
+#define PIN_FLOT_DER  33
+<span class="c">// TFT_eSPI, en User_Setup.h</span>
+#define TFT_MOSI 23
+#define TFT_SCLK 18
+#define TFT_MISO 19
+#define TFT_CS    5
+#define TFT_DC   16
+#define TFT_RST  17
+#define TOUCH_CS 21</pre>
+    </section>
+  </div>
+
+  <div class="cols">
+    <section>
+      <h2>Primera prueba del motor</h2>
+      <ol class="steps">
+        <li>Con el multímetro, mide gris–rojo y amarillo–verde: pocos ohms en cada par y circuito abierto entre pares. Anota el valor.</li>
+        <li>Revisa que los dos resistores chicos junto al chip del DRV8825 digan <code>R100</code>. Así la corriente es I = 2 × Vref.</li>
+        <li>Identifica el + y el − del cable cortado del adaptador con el multímetro.</li>
+        <li>Conecta todo menos el motor. El ESP32 va por USB al PC, así que el LM2596 puede esperar.</li>
+        <li>Enciende los 12 V. Mide entre el tornillo del potenciómetro y GND y ajústalo a <b>0,35 V</b> (≈ 0,7 A).</li>
+        <li>Apaga los 12 V, conecta el motor, vuelve a encender y parte a velocidad baja.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Cuidados</h2>
+      <ul class="care">
+        <li>Nunca conectes ni desconectes el motor con los 12 V encendidos: quema el DRV8825.</li>
+        <li>El condensador va lo más cerca posible de VMOT y GND, con la franja (−) a GND.</li>
+        <li>Todas las tierras van unidas: adaptador, LM2596, DRV8825 y ESP32.</li>
+        <li>Ajusta el LM2596 a 5,0 V antes de conectarle el ESP32. Mientras el ESP32 esté en el USB del PC, deja suelto el cable de 5 V a VIN; el GND sí queda conectado.</li>
+        <li>EN queda activo mientras el ESP32 arranca. Si quieres que el motor quede suelto en ese momento, agrega un resistor de 10 kΩ entre EN y 3V3.</li>
+        <li>Los flotadores van solo al ESP32, nunca a 12 V.</li>
+        <li>El disipador va sobre el chip y no debe tocar el potenciómetro ni la caja de PLA.</li>
+      </ul>
+    </section>
+  </div>
+</main>
