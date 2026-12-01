@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemelo digital hidráulico · F1–F3</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Gemelo digital hidráulico · F1–F3</h1>
+    <p class="sub">Reproduce la apertura real de los solenoides y calcula cómo se mueve el agua entre los baños. Modelo referencial: las fugas y las bombas son supuestos ajustables.</p>
+  </div>
+  <label class="dataset">Registro
+    <select id="dataset"></select>
+  </label>
+</header>
+
+<section class="player" aria-label="Reproducción">
+  <button id="play" class="btn primary" aria-label="Reproducir">▶</button>
+  <label>Velocidad
+    <select id="speed">
+      <option value="1">×1 (tiempo real)</option>
+      <option value="10">×10</option>
+      <option value="60" selected>×60 (1 min/s)</option>
+      <option value="600">×600 (10 min/s)</option>
+      <option value="3600">×3600 (1 h/s)</option>
+      <option value="21600">×21600 (6 h/s)</option>
+      <option value="86400">×86400 (1 d/s)</option>
+    </select>
+  </label>
+  <input id="seek" type="range" min="0" max="1" step="1" value="0" aria-label="Instante del registro">
+  <div class="clock"><span id="clock-date">—</span><span id="clock-rel" class="muted">—</span></div>
+  <button id="fill-demo" class="btn">Ver llenado de una chaqueta vacía</button>
+</section>
+
+<main class="layout">
+  <section class="plant card">
+    <svg id="plant" viewBox="0 0 1000 600" role="img" aria-labelledby="plant-title plant-desc">
+      <title id="plant-title">Diagrama animado del sistema de agua</title>
+      <desc id="plant-desc">Anillos de agua caliente y fría con la purga, tres cajas de solenoides, las chaquetas de F1, F2 y F3 y los dos baños con su nivel.</desc>
+    </svg>
+    <div class="legend">
+      <span><i class="sw hot"></i>Circuito caliente</span>
+      <span><i class="sw cold"></i>Circuito frío</span>
+      <span><i class="sw hose"></i>Mangueras a la chaqueta</span>
+      <span><i class="sym valve"></i>Válvula manual (abierta)</span>
+      <span><i class="sym leak"></i>Solenoide cerrado con fuga &gt; 1 mL/h</span>
+      <span class="muted">Las rayas se mueven a la velocidad real del agua</span>
+    </div>
+    <div id="tooltip" class="tooltip" hidden></div>
+  </section>
+
+  <aside class="side">
+    <div class="card">
+      <h2>Ahora</h2>
+      <div class="hero"><span id="now-rate">—</span><small>tasa de traspaso del baño caliente al frío</small></div>
+      <div class="hero"><span id="now-cum">—</span><small>traspaso acumulado desde el inicio del registro</small></div>
+      <table class="mini" id="now-reactors"></table>
+      <table class="mini" id="now-baths"></table>
+    </div>
+    <div class="card">
+      <h2>Fugas en este instante</h2>
+      <table class="mini" id="now-leaks"></table>
+    </div>
+  </aside>
+</main>
+
+<section class="card charts">
+  <h2>Volumen de agua en cada baño</h2>
+  <p class="muted">Sin reponer agua. La línea punteada es el borde de la cuba: si un baño la alcanza, rebalsa. Clic en el gráfico para ir a ese instante.</p>
+  <div class="chart-wrap"><canvas id="chart-vol" height="240"></canvas><div class="tooltip" id="chart-tip" hidden></div></div>
+  <h2>Solenoides abiertos</h2>
+  <p class="muted">Fracción del tiempo con la pareja fría abierta (azul, hacia arriba) o la caliente (rojo, hacia abajo).</p>
+  <div class="chart-wrap"><canvas id="chart-valves" height="150"></canvas></div>
+</section>
+
+<section class="analysis">
+  <div class="card">
+    <h2>¿En qué estados pasa el agua al baño frío?</h2>
+    <p class="muted">Todo el registro, agrupado por cuántos fermentadores enfrían y calientan a la vez.</p>
+    <table class="data" id="by-class"></table>
+  </div>
+  <div class="card">
+    <h2>Solenoides cerrados por donde más pasa agua</h2>
+    <p class="muted">Volumen total que atraviesa cada solenoide mientras está cerrado.</p>
+    <table class="data" id="by-valve"></table>
+  </div>
+  <div class="card wide">
+    <h2>Comparación de soluciones</h2>
+    <p class="muted">Mismo registro y mismos parámetros, cambiando una sola cosa.</p>
+    <table class="data" id="scenarios"></table>
+  </div>
+</section>
+
+<section class="card params">
+  <h2>Parámetros</h2>
+  <p class="muted">Las fugas no están medidas. El tamaño del traspaso escala con la fuga, pero en qué estados ocurre y en qué sentido casi no depende de ella. Ajusta la fuga hasta reproducir el rebalse que observas.</p>
+  <div id="param-grid" class="param-grid"></div>
+  <div class="param-actions">
+    <button id="reset" class="btn">Restablecer valores</button>
+    <span id="param-error" class="error" role="alert"></span>
+  </div>
+</section>
+
+<script src="data/valvulas.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
