@@ -335,3 +335,22 @@
 
 - Se extrajo `temperature_signals(raw, t0)` de `RecalibrationV3._process_temperature()` en `src/wine_fermentation/models/historical/calibration.py` para reutilizar el mismo procesamiento de temperatura con los registros del holdout LAB022–024. El método histórico ahora delega el cálculo a la función compartida y sigue guardando la auditoría por lote.
 - Los notebooks `16_2_zenteno_recalibration_legacy_biomass_weight` (G/F) y `17_2_zenteno_single_sugar_legacy_biomass_weight` (S) llaman directamente a la función al preparar LAB022–024. Ambos usan el mismo perfil de referencia 20/45 que los demás lotes y lo interpolan a los tiempos de simulación. Las dos parejas `.source.ipynb` y `.executed.ipynb` ya incorporaban el cambio al registrarlo aquí.
+
+### 2026-12-01 · diagnóstico 37, modelo S frente a G/F con mismas entradas
+
+- Archivos: nuevos `notebooks/diagnostics/37_modelo_s_vs_gf_mismas_entradas.source.ipynb` y `.executed.ipynb`. No se modificó ningún otro notebook, dato, config ni modelo.
+- Cambio: diagnóstico de por qué S (17_2, Kie0=96,27) parece peor que G/F (16_2 con regla 16_3). Tiene cinco partes:
+  - A: química en lazo abierto con entradas idénticas, más una sensibilidad con X0=0,225 en LAB023–024.
+  - B: CO₂ con la misma capa de gas, usando los pares archivados y los reajustados, con fases y máximos.
+  - C: oráculo S ajustado a trayectorias G/F sin ruido (solo niveles con Kie 96 o libre, y denso con niveles más tasa), y mecanismo de la tasa específica en el mismo estado.
+  - D: reajustes de S con datos reales (Kie libre y Kie 168) y CO₂ con el gas reajustado por variante.
+  - E: EKF S del EKF 20 («Q ajustado») con las entradas del EKF 20, las del EKF 21 y las armonizadas con el EKF G/F 16_3, comparado con `figuras_16_3_model_ekf/rmse.csv`.
+  - Convenciones: LAB016–018 con densidad 2,5(ρ−1000) y X0 corregidas en LAB019–021. Los reajustes quedan solo en memoria y no se exporta nada.
+- Verificación:
+  - Los simuladores reproducen los RMSE de calibración guardados del G/F y del S 17_2.
+  - Dos ejecuciones con nbclient en el kernel fermentation, sin errores y con cifras idénticas. Paridad SOURCE/EXECUTED y revisión visual de las cuatro figuras.
+  - Azúcar con las mismas entradas: G/F 10,69 frente a S 10,46 g/L.
+  - CO₂ en lazo abierto: .1467 → .1593 (+8,6 %). El gas reajustado no tiene efecto.
+  - Oráculo: Kie 96 .1596, Kie libre .1528, denso .1508. Real con Kie libre: .1519 (Kie0 en la cota 1000, Ks0 43,5).
+  - EKF S, CO₂: .1219 con entradas EKF 21, .1122 armonizado, frente a G/F .0936.
+  - Azúcar LAB019–024: S 10,01 → 11,22 g/L con EKF, frente a G/F 10,69 → 9,30.

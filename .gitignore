@@ -11,3 +11,4 @@ Thumbs.db
 /tmp/
 /docs/presentaciones/**/*.png
 /results/cad/
+.claude/
